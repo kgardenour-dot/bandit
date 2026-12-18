@@ -22,57 +22,48 @@ export default function About() {
           className="text-center"
         >
           <h2 className="text-5xl md:text-6xl font-bold text-off-white mb-8 tracking-tight">
-            About Bandit Innovations
+            Made for life beyond the screen.
           </h2>
 
           <div className="bg-white/5 backdrop-blur-sm rounded-3xl p-8 md:p-12 border border-white/10 shadow-2xl">
-            <motion.p
-              className="text-xl md:text-2xl text-off-white/90 leading-relaxed mb-6"
+            <motion.div
               initial={{ opacity: 0 }}
               animate={isInView ? { opacity: 1 } : { opacity: 0 }}
               transition={{ delay: 0.3, duration: 0.8 }}
             >
-              We're a small, independent studio building apps that span the full spectrum of human experience.
-            </motion.p>
+              <p className="text-lg md:text-xl text-off-white/90 leading-relaxed mb-6">
+                Bandit Innovations is an independent app studio creating practical, thoughtfully designed tools for everyday life and extraordinary pursuits.
+              </p>
 
-            <motion.p
-              className="text-lg md:text-xl text-off-white/80 leading-relaxed mb-6"
-              initial={{ opacity: 0 }}
-              animate={isInView ? { opacity: 1 } : { opacity: 0 }}
-              transition={{ delay: 0.5, duration: 0.8 }}
-            >
-              From helping people navigate their wellness journey with compassion, to keeping loved ones connected through 
-              thoughtful moments, to unleashing pure chaos and laughter — we don't believe apps have to be just one thing. 
-              They can be serious and silly, heartfelt and hilarious, meaningful and messy.
-            </motion.p>
+              <p className="text-lg md:text-xl text-off-white/80 leading-relaxed mb-6">
+                Whether you&apos;re collecting inspiration, organizing your interests, or chasing your next adventure, our apps are built to make the experience better.
+              </p>
 
-            <motion.p
-              className="text-lg md:text-xl text-off-white/80 leading-relaxed mb-8"
-              initial={{ opacity: 0 }}
-              animate={isInView ? { opacity: 1 } : { opacity: 0 }}
-              transition={{ delay: 0.7, duration: 0.8 }}
-            >
-              Every app we create is designed with intention and joy — because technology should be thoughtful, beautiful, human, 
-              and sometimes just plain fun.
-            </motion.p>
+              <p className="text-lg md:text-xl text-off-white/80 leading-relaxed mb-8">
+                Less clutter. More purpose. More time for what you love.
+              </p>
 
-            <motion.p
-              className="text-2xl md:text-3xl text-off-white font-medium text-center"
-              initial={{ opacity: 0 }}
-              animate={isInView ? { opacity: 1 } : { opacity: 0 }}
-              transition={{ delay: 0.9, duration: 0.8 }}
-            >
-              Welcome to Bandit Innovations.
-            </motion.p>
+              <p className="text-2xl md:text-3xl text-off-white font-medium">
+                Welcome to Bandit Innovations. <span aria-hidden="true">🐾</span>
+              </p>
+            </motion.div>
 
-            {/* Decorative paw prints */}
             <motion.div
-              className="mt-8 text-4xl opacity-50"
-              initial={{ opacity: 0, scale: 0 }}
-              animate={isInView ? { opacity: 0.5, scale: 1 } : { opacity: 0, scale: 0 }}
-              transition={{ delay: 0.9, duration: 0.5 }}
+              className="mt-10 pt-10 border-t border-white/15"
+              initial={{ opacity: 0 }}
+              animate={isInView ? { opacity: 1 } : { opacity: 0 }}
+              transition={{ delay: 0.6, duration: 0.8 }}
             >
-              🐾
+              <p className="text-lg md:text-xl text-off-white/80 leading-relaxed mb-6">
+                Named in honor of Bandit — the goodest boy and my best friend. The 15 years I was lucky enough to share with him will always serve as a reminder that the best things in life aren&apos;t things at all. They&apos;re the experiences we have, the adventures we share, and the memories we make along the way.
+              </p>
+
+              <p className="text-lg md:text-xl text-off-white/80 leading-relaxed mb-8">
+                Rest easy, good boy.
+              </p>
+
+              <p className="text-lg md:text-xl text-off-white font-medium">Bandit</p>
+              <p className="text-lg md:text-xl text-off-white/70 italic mt-1">1995–2010</p>
             </motion.div>
           </div>
         </motion.div>
