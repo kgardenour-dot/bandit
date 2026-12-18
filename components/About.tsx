@@ -55,7 +55,11 @@ export default function About() {
               transition={{ delay: 0.6, duration: 0.8 }}
             >
               <p className="text-lg md:text-xl text-off-white/80 leading-relaxed mb-6">
-                Named in honor of Bandit — the goodest boy and my best friend. The 15 years I was lucky enough to share with him will always serve as a reminder that the best things in life aren&apos;t things at all. They&apos;re the experiences we have, the adventures we share, and the memories we make along the way.
+                Bandit Innovations is named in honor of my best friend, Bandit.
+              </p>
+
+              <p className="text-lg md:text-xl text-off-white/80 leading-relaxed mb-6">
+                The 15 years I was lucky enough to share with him will always serve as a reminder that the best things in life aren&apos;t things at all. They&apos;re the experiences we have, the adventures we share, and the memories we make along the way.
               </p>
 
               <p className="text-lg md:text-xl text-off-white/80 leading-relaxed mb-8">

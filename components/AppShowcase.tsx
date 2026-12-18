@@ -42,7 +42,7 @@ const apps: App[] = [
     lead: 'Your favorite recipes. One deliciously organized place.',
     description: 'ChefLinks brings your culinary inspiration together in one easy-to-use app. Save recipes from Instagram, TikTok, YouTube, blogs, and websites, organize them into personalized collections, and spend less time searching and more time cooking.',
     color: 'bg-gradient-to-br from-[#241614] via-[#4A2822] to-[#7A3E32]',
-    accentColor: 'border-transparent hover:border-[#F0502F]',
+    accentColor: 'border-[#F6E7D8] hover:border-[#FDF6F1]',
     logo: '/logos/cheflinks-icon.png',
     logoWidth: 1024,
     logoHeight: 1024,
